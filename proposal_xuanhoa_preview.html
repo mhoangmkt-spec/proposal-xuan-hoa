@@ -1,0 +1,1877 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kế hoạch Marketing — Viện Dưỡng Lão Xuân Hoa</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Be+Vietnam+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --coral:       #E8693A;
+  --coral-light: #FEF0E9;
+  --coral-mid:   #F5A882;
+  --cream:       #FAF9F5;
+  --cream-dark:  #F0EBE3;
+  --white:       #FFFFFF;
+  --black:       #1C1917;
+  --gray:        #6B6560;
+  --gray-dim:    #9E9590;
+  --border:      #E5DDD5;
+  --serif: 'Playfair Display', serif;
+  --sans:  'Be Vietnam Pro', sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: #1a1a1a;
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  font-family: var(--sans);
+}
+
+.page {
+  width: 1123px;
+  height: 794px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 8px 40px rgba(0,0,0,0.5);
+  flex-shrink: 0;
+}
+
+.eyebrow {
+  font-family: var(--sans);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--coral);
+  margin-bottom: 16px;
+}
+
+.pg-num {
+  position: absolute;
+  bottom: 24px;
+  right: 36px;
+  font-family: var(--sans);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  color: rgba(28,25,23,0.14);
+}
+.pg-num.light { color: rgba(255,255,255,0.18); }
+
+/* ================================
+   TRANG 0 — COVER
+================================ */
+.p0 { background: var(--black); }
+.p0::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 70% 80% at 90% 40%, rgba(232,105,58,0.18) 0%, transparent 60%),
+    radial-gradient(ellipse 40% 50% at 5% 90%,  rgba(232,105,58,0.07) 0%, transparent 55%);
+}
+.p0-inner {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 52px 80px;
+}
+.p0-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.p0-agency {
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.35);
+}
+.p0-tag {
+  font-family: var(--sans);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--coral);
+  border: 1px solid rgba(232,105,58,0.35);
+  padding: 5px 12px;
+  border-radius: 20px;
+}
+.p0-middle { display: flex; flex-direction: column; gap: 0; }
+.p0-label {
+  font-family: var(--serif);
+  font-size: 38px;
+  font-weight: 700;
+  letter-spacing: 0px;
+  text-transform: none;
+  color: var(--coral);
+  margin-bottom: 10px;
+  line-height: 1.15;
+}
+.p0-headline {
+  font-family: var(--sans);
+  font-size: 18px;
+  font-weight: 300;
+  color: rgba(255,255,255,0.4);
+  line-height: 1.4;
+  margin-bottom: 0px;
+  letter-spacing: 0.5px;
+}
+.p0-headline em { color: var(--coral); font-style: italic; }
+.p0-client {
+  font-family: var(--sans);
+  font-size: 18px;
+  font-weight: 300;
+  color: rgba(255,255,255,0.55);
+  margin-top: 12px;
+  letter-spacing: 0.3px;
+}
+.p0-client strong { color: rgba(255,255,255,0.85); font-weight: 600; }
+.p0-bar {
+  width: 100%;
+  height: 1px;
+  background: rgba(232,105,58,0.2);
+  margin: 24px 0 0;
+  position: relative;
+}
+.p0-bar::before {
+  content: '';
+  position: absolute;
+  left: 0; top: 0;
+  width: 260px; height: 1px;
+  background: var(--coral);
+  box-shadow: 0 0 12px rgba(232,105,58,0.6);
+}
+.p0-bottom { display: flex; justify-content: space-between; align-items: flex-end; }
+.p0-meta { display: flex; flex-direction: column; gap: 6px; }
+.p0-meta-item {
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 400;
+  color: rgba(255,255,255,0.35);
+  letter-spacing: 0.5px;
+}
+.p0-meta-item span { color: rgba(255,255,255,0.65); font-weight: 500; }
+.p0-pg {
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  color: rgba(255,255,255,0.18);
+}
+
+/* ================================
+   SHARED — content pages inner
+================================ */
+.page-inner {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 44px 72px 36px;
+}
+.page-heading {
+  font-family: var(--serif);
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--black);
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+/* ================================
+   TRANG 1 — PHÂN TÍCH THỊ TRƯỜNG
+================================ */
+.p1 { background: var(--cream); }
+.p1-callout {
+  background: var(--black);
+  border-radius: 10px;
+  padding: 20px 24px;
+  margin-bottom: 20px;
+  position: relative;
+  overflow: hidden;
+}
+.p1-callout::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 60% 80% at 95% 50%, rgba(232,105,58,0.18) 0%, transparent 60%);
+}
+.p1-callout-label {
+  font-family: var(--sans);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--coral-mid);
+  margin-bottom: 6px;
+  position: relative; z-index: 1;
+}
+.p1-callout-text {
+  font-family: var(--serif);
+  font-size: 18px;
+  font-weight: 700;
+  color: rgba(255,255,255,0.92);
+  line-height: 1.35;
+  position: relative; z-index: 1;
+}
+.p1-callout-sub {
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 300;
+  color: rgba(255,255,255,0.5);
+  line-height: 1.6;
+  margin-top: 6px;
+  position: relative; z-index: 1;
+}
+.p1-opp-label {
+  font-family: var(--sans);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--coral);
+  margin-bottom: 12px;
+}
+.p1-cards { display: flex; gap: 14px; }
+.p1-card {
+  flex: 1;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 18px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.p1-card-num {
+  font-family: var(--serif);
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--coral);
+  opacity: 0.25;
+  line-height: 1;
+}
+.p1-card-title {
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--black);
+  line-height: 1.35;
+}
+.p1-card-body {
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 300;
+  color: var(--gray);
+  line-height: 1.65;
+}
+
+/* ================================
+   TRANG 2 — PHÂN KHÚC KHÁCH HÀNG
+================================ */
+.p2 { background: var(--white); }
+.p2-groups { display: flex; gap: 16px; margin-bottom: 18px; }
+.p2-group {
+  flex: 1;
+  background: var(--cream);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 18px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+.p2-group.hi {
+  border-color: rgba(232,105,58,0.3);
+  background: var(--coral-light);
+}
+.p2-group-tag {
+  font-family: var(--sans);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gray-dim);
+  margin-bottom: 4px;
+}
+.p2-group.hi .p2-group-tag { color: var(--coral); }
+.p2-group-title {
+  font-family: var(--serif);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--black);
+  line-height: 1.25;
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+.p2-group.hi .p2-group-title { border-color: rgba(232,105,58,0.2); }
+.p2-group-intro {
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 300;
+  color: var(--gray);
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+.p2-rows { display: flex; flex-direction: column; gap: 8px; }
+.p2-row { display: flex; gap: 10px; align-items: flex-start; }
+.p2-row-key {
+  font-family: var(--sans);
+  font-size: 9px;
+  font-weight: 700;
+  color: var(--gray-dim);
+  min-width: 58px;
+  padding-top: 2px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  flex-shrink: 0;
+}
+.p2-group.hi .p2-row-key { color: rgba(232,105,58,0.7); }
+.p2-row-val {
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 400;
+  color: var(--black);
+  line-height: 1.55;
+}
+.p2-budget {
+  background: var(--cream-dark);
+  border-radius: 10px;
+  padding: 14px 18px;
+}
+.p2-budget-label {
+  font-family: var(--sans);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--coral);
+  margin-bottom: 10px;
+}
+.p2-budget-bars { display: flex; gap: 20px; }
+.p2-bar-item { flex: 1; display: flex; flex-direction: column; gap: 5px; }
+.p2-bar-track {
+  height: 5px;
+  background: var(--border);
+  border-radius: 3px;
+  overflow: hidden;
+}
+.p2-bar-fill { height: 100%; background: var(--coral); border-radius: 3px; }
+.p2-bar-pct {
+  font-family: var(--sans);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--black);
+}
+.p2-bar-desc {
+  font-family: var(--sans);
+  font-size: 10px;
+  font-weight: 300;
+  color: var(--gray);
+  line-height: 1.5;
+}
+
+/* ================================
+   TRANG 3 — MỤC TIÊU & KPI
+================================ */
+.p3 { background: var(--cream); }
+.p3-metrics { display: flex; gap: 14px; margin-bottom: 18px; }
+.p3-metric {
+  flex: 1;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px 16px 14px;
+}
+.p3-metric-val {
+  font-family: var(--serif);
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--coral);
+  line-height: 1;
+  margin-bottom: 5px;
+}
+.p3-metric-label {
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 400;
+  color: var(--gray);
+  line-height: 1.5;
+}
+.p3-kpi-label {
+  font-family: var(--sans);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--coral);
+  margin-bottom: 8px;
+}
+.p3-table { width: 100%; border-collapse: collapse; font-family: var(--sans); }
+.p3-table th {
+  font-size: 9px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--gray-dim);
+  text-align: left;
+  padding: 7px 10px;
+  background: var(--cream-dark);
+  border-bottom: 1px solid var(--border);
+}
+.p3-table th:not(:first-child) { text-align: center; }
+.p3-table td {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--black);
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: middle;
+}
+.p3-table td:not(:first-child) { text-align: center; color: var(--gray); }
+.p3-table tr:last-child td {
+  font-weight: 600;
+  color: var(--coral);
+  background: var(--coral-light);
+}
+.p3-note {
+  margin-top: auto;
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 300;
+  color: var(--gray-dim);
+  line-height: 1.65;
+  padding: 12px 14px;
+  border-left: 2px solid var(--coral);
+  background: var(--coral-light);
+  border-radius: 0 6px 6px 0;
+}
+
+/* ================================
+   TRANG 4 — CHIẾN LƯỢC TỔNG THỂ
+================================ */
+.p4 { background: var(--white); }
+.p4-journey-label {
+  font-family: var(--sans);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gray-dim);
+  margin-bottom: 10px;
+}
+.p4-journey {
+  display: flex;
+  align-items: stretch;
+  gap: 0;
+  margin-bottom: 24px;
+}
+.p4-step {
+  flex: 1;
+  background: var(--cream);
+  border: 1px solid var(--border);
+  padding: 14px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.p4-step:first-child { border-radius: 8px 0 0 8px; }
+.p4-step:last-child  { border-radius: 0 8px 8px 0; }
+.p4-step.active { background: var(--black); border-color: var(--black); }
+.p4-step-num {
+  font-family: var(--sans);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--gray-dim);
+}
+.p4-step.active .p4-step-num { color: var(--coral-mid); }
+.p4-step-name {
+  font-family: var(--serif);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--black);
+  line-height: 1.2;
+}
+.p4-step.active .p4-step-name { color: rgba(255,255,255,0.92); }
+.p4-step-sub {
+  font-family: var(--sans);
+  font-size: 10px;
+  font-weight: 300;
+  color: var(--gray-dim);
+  line-height: 1.5;
+}
+.p4-step.active .p4-step-sub { color: rgba(255,255,255,0.45); }
+.p4-arrow {
+  width: 20px;
+  flex-shrink: 0;
+  background: var(--cream-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--coral);
+  font-size: 14px;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+.p4-channel-label {
+  font-family: var(--sans);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--coral);
+  margin-bottom: 8px;
+}
+.p4-table { width: 100%; border-collapse: collapse; font-family: var(--sans); }
+.p4-table th {
+  font-size: 9px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--gray-dim);
+  text-align: left;
+  padding: 7px 12px;
+  background: var(--cream);
+  border-bottom: 1px solid var(--border);
+}
+.p4-table td {
+  font-size: 12px;
+  color: var(--black);
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+  line-height: 1.5;
+}
+.p4-table td:first-child { font-weight: 600; width: 160px; }
+.p4-table td:nth-child(2) { font-size: 11px; color: var(--gray); width: 180px; }
+.p4-table td:nth-child(3) { font-size: 11px; color: var(--gray); }
+.badge {
+  display: inline-block;
+  background: var(--coral-light);
+  color: var(--coral);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 2px 7px;
+  border-radius: 20px;
+  margin-left: 6px;
+  vertical-align: middle;
+}
+
+/* ================================
+   TRANG 5 — PURCHASE DRIVER
+================================ */
+.p5 { background: var(--cream); }
+.p5-drivers { display: flex; gap: 14px; margin-bottom: 0; flex: 1; }
+.p5-driver-main {
+  flex: 2;
+  background: var(--black);
+  border-radius: 10px;
+  padding: 24px 22px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.p5-driver-main::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 60% 70% at 90% 20%, rgba(232,105,58,0.2) 0%, transparent 60%);
+}
+.p5-driver-sub {
+  flex: 1;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 20px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.p5-driver-tag {
+  font-family: var(--sans);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--coral-mid);
+  position: relative; z-index: 1;
+}
+.p5-driver-sub .p5-driver-tag { color: var(--gray-dim); }
+.p5-driver-title {
+  font-family: var(--serif);
+  font-size: 22px;
+  font-weight: 700;
+  color: rgba(255,255,255,0.92);
+  line-height: 1.25;
+  position: relative; z-index: 1;
+}
+.p5-driver-sub .p5-driver-title {
+  font-size: 16px;
+  color: var(--black);
+}
+.p5-driver-body {
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 300;
+  color: rgba(255,255,255,0.55);
+  line-height: 1.7;
+  position: relative; z-index: 1;
+}
+.p5-driver-sub .p5-driver-body { color: var(--gray); font-size: 11px; }
+.p5-driver-note {
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--coral-mid);
+  position: relative; z-index: 1;
+  padding: 8px 10px;
+  background: rgba(232,105,58,0.1);
+  border-radius: 6px;
+  border-left: 2px solid var(--coral);
+  line-height: 1.5;
+  margin-top: auto;
+}
+.p5-subs { display: flex; flex-direction: column; gap: 12px; flex: 1; }
+
+/* ================================
+   TRANG 6 — CONTENT NHÓM A
+================================ */
+.p6 { background: var(--white); }
+.p6-goal {
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 300;
+  color: var(--gray);
+  line-height: 1.6;
+  padding: 10px 14px;
+  background: var(--cream);
+  border-radius: 6px;
+  margin-bottom: 16px;
+  border-left: 2px solid var(--coral);
+}
+.p6-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 12px;
+  flex: 1;
+}
+.p6-item {
+  background: var(--cream);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+.p6-item-tag {
+  font-family: var(--sans);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--coral);
+  margin-bottom: 4px;
+}
+.p6-item-title {
+  font-family: var(--serif);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--black);
+  line-height: 1.25;
+  margin-bottom: 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+}
+.p6-rows { display: flex; flex-direction: column; gap: 6px; }
+.p6-row { display: flex; gap: 8px; align-items: flex-start; }
+.p6-row-key {
+  font-family: var(--sans);
+  font-size: 9px;
+  font-weight: 700;
+  color: var(--gray-dim);
+  min-width: 52px;
+  padding-top: 1px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  flex-shrink: 0;
+}
+.p6-row-val {
+  font-family: var(--sans);
+  font-size: 10.5px;
+  font-weight: 400;
+  color: var(--black);
+  line-height: 1.55;
+}
+
+/* ================================
+   TRANG 7 — CONTENT NHÓM B
+================================ */
+.p7 { background: var(--cream); }
+.p7-goal {
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 300;
+  color: var(--gray);
+  line-height: 1.6;
+  padding: 10px 14px;
+  background: var(--white);
+  border-radius: 6px;
+  margin-bottom: 14px;
+  border-left: 2px solid var(--gray-dim);
+}
+.p7-cols {
+  display: flex;
+  gap: 12px;
+  flex: 1;
+}
+.p7-col { flex: 1; display: flex; flex-direction: column; gap: 10px; }
+.p7-item {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px 14px;
+}
+.p7-item-tag {
+  font-family: var(--sans);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--gray-dim);
+  margin-bottom: 2px;
+}
+.p7-item-title {
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--black);
+  line-height: 1.3;
+  margin-bottom: 6px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--border);
+}
+.p7-item-body {
+  font-family: var(--sans);
+  font-size: 10.5px;
+  font-weight: 300;
+  color: var(--gray);
+  line-height: 1.55;
+}
+.p7-freq {
+  background: var(--cream-dark);
+  border-radius: 8px;
+  padding: 12px 14px;
+}
+.p7-freq-label {
+  font-family: var(--sans);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--coral);
+  margin-bottom: 8px;
+}
+.p7-freq-table { width: 100%; border-collapse: collapse; font-family: var(--sans); }
+.p7-freq-table th {
+  font-size: 9px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--gray-dim);
+  text-align: left;
+  padding: 5px 8px;
+  border-bottom: 1px solid var(--border);
+}
+.p7-freq-table td {
+  font-size: 11px;
+  color: var(--black);
+  padding: 5px 8px;
+  border-bottom: 1px solid var(--border);
+}
+.p7-freq-table td:not(:first-child) { color: var(--gray); }
+.p7-freq-table tr:last-child td { border-bottom: none; }
+
+/* ================================
+   TRANG 8 — KẾ HOẠCH QC
+================================ */
+.p8 { background: var(--white); }
+.p8-cols { display: flex; gap: 16px; flex: 1; }
+.p8-col-left { flex: 1.3; display: flex; flex-direction: column; gap: 14px; }
+.p8-col-right { flex: 1; display: flex; flex-direction: column; gap: 14px; }
+.p8-section-label {
+  font-family: var(--sans);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--coral);
+  margin-bottom: 8px;
+}
+.p8-table { width: 100%; border-collapse: collapse; font-family: var(--sans); }
+.p8-table th {
+  font-size: 9px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--gray-dim);
+  text-align: left;
+  padding: 6px 10px;
+  background: var(--cream);
+  border-bottom: 1px solid var(--border);
+}
+.p8-table td {
+  font-size: 11px;
+  color: var(--black);
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+  line-height: 1.5;
+}
+.p8-table td:first-child { color: var(--gray); font-weight: 500; }
+.p8-table .total-row td { font-weight: 700; color: var(--coral); background: var(--coral-light); }
+.p8-setup {
+  background: var(--cream);
+  border-radius: 8px;
+  padding: 14px 14px;
+}
+.p8-targeting {
+  background: var(--cream);
+  border-radius: 8px;
+  padding: 14px 14px;
+}
+.p8-targeting-body {
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 300;
+  color: var(--gray);
+  line-height: 1.7;
+}
+.p8-targeting-body strong { font-weight: 600; color: var(--black); }
+.p8-funnel {
+  background: var(--black);
+  border-radius: 8px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.p8-funnel-step {
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 400;
+  color: rgba(255,255,255,0.7);
+  line-height: 1.4;
+  padding: 6px 10px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 5px;
+}
+.p8-funnel-step strong { color: var(--coral-mid); font-weight: 600; }
+.p8-funnel-arrow {
+  font-size: 11px;
+  color: rgba(232,105,58,0.4);
+  text-align: center;
+  line-height: 1;
+}
+
+/* ================================
+   TRANG 9 — DỰ BÁO DOANH THU
+================================ */
+.p9 { background: var(--cream); }
+.p9-top { display: flex; gap: 14px; margin-bottom: 14px; }
+.p9-funnel-box {
+  flex: 1;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 14px 14px;
+}
+.p9-clv-box {
+  width: 220px;
+  flex-shrink: 0;
+  background: var(--black);
+  border-radius: 8px;
+  padding: 16px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  position: relative;
+  overflow: hidden;
+}
+.p9-clv-box::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 60% 60% at 80% 20%, rgba(232,105,58,0.2) 0%, transparent 60%);
+}
+.p9-clv-label {
+  font-family: var(--sans);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--coral-mid);
+  position: relative; z-index: 1;
+}
+.p9-clv-val {
+  font-family: var(--serif);
+  font-size: 28px;
+  font-weight: 700;
+  color: rgba(255,255,255,0.92);
+  line-height: 1;
+  position: relative; z-index: 1;
+}
+.p9-clv-sub {
+  font-family: var(--sans);
+  font-size: 10px;
+  font-weight: 300;
+  color: rgba(255,255,255,0.45);
+  line-height: 1.5;
+  position: relative; z-index: 1;
+}
+.p9-clv-cir {
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--coral-mid);
+  position: relative; z-index: 1;
+  margin-top: 4px;
+}
+.p9-section-label {
+  font-family: var(--sans);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--coral);
+  margin-bottom: 7px;
+}
+.p9-funnel-table { width: 100%; border-collapse: collapse; font-family: var(--sans); }
+.p9-funnel-table th {
+  font-size: 9px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--gray-dim);
+  text-align: left;
+  padding: 4px 8px;
+  background: var(--cream);
+  border-bottom: 1px solid var(--border);
+}
+.p9-funnel-table th:not(:first-child) { text-align: center; }
+.p9-funnel-table td {
+  font-size: 13px;
+  color: var(--black);
+  padding: 4px 8px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: middle;
+}
+.p9-funnel-table td:not(:first-child) { text-align: center; color: var(--gray); font-size: 13px; }
+.p9-funnel-table .highlight-row td { font-weight: 600; color: var(--coral); }
+.p9-funnel-table .revenue-row td { background: var(--coral-light); font-weight: 600; color: var(--black); }
+.p9-funnel-table .revenue-row td:not(:first-child) { color: var(--coral); }
+.p9-funnel-table .spend-row td { background: var(--cream); font-weight: 500; color: var(--black); }
+.p9-funnel-table .group-sep td { border-top: 2px solid var(--border); }
+.p9-note { font-size: 12px; color: var(--gray); margin-top: 8px; font-style: italic; }
+.p9-scenario {
+  flex: 1;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px 14px;
+}
+.p9-scenario-table { width: 100%; border-collapse: collapse; font-family: var(--sans); }
+.p9-scenario-table th {
+  font-size: 9px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--gray-dim);
+  text-align: left;
+  padding: 5px 8px;
+  background: var(--cream);
+  border-bottom: 1px solid var(--border);
+}
+.p9-scenario-table td {
+  font-size: 10.5px;
+  color: var(--black);
+  padding: 5px 8px;
+  border-bottom: 1px solid var(--border);
+}
+.p9-scenario-table tr:last-child td { border-bottom: none; font-weight: 600; color: var(--coral); }
+.p9-cpa {
+  flex: 1;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px 14px;
+}
+.p9-cpa-table { width: 100%; border-collapse: collapse; font-family: var(--sans); }
+.p9-cpa-table td {
+  font-size: 10.5px;
+  color: var(--black);
+  padding: 5px 8px;
+  border-bottom: 1px solid var(--border);
+}
+.p9-cpa-table td:first-child { color: var(--gray); font-size: 10px; }
+.p9-cpa-table td:last-child { font-weight: 600; text-align: right; }
+.p9-cpa-table tr:last-child td { border-bottom: none; color: var(--coral); }
+.p9-cpa-table .ok td:last-child::after { content: ' ✅'; }
+
+/* ================================
+   TRANG 10 — TIMELINE
+================================ */
+.p10 { background: var(--white); }
+.p10-phases { display: flex; gap: 14px; width: 100%; margin-top: 8px; }
+.p10-phase {
+  flex: 1;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.p10-phase-header {
+  background: var(--cream-dark);
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--border);
+}
+.p10-phase-num {
+  font-family: var(--sans);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--coral);
+  margin-bottom: 4px;
+}
+.p10-phase-title {
+  font-family: var(--serif);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--black);
+  line-height: 1.25;
+}
+.p10-phase-period {
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 400;
+  color: var(--gray);
+  margin-top: 3px;
+}
+.p10-phase-body { padding: 16px 16px; flex: 1; }
+.p10-items { display: flex; flex-direction: column; gap: 9px; }
+.p10-item { display: flex; gap: 10px; align-items: flex-start; }
+.p10-dot {
+  width: 6px;
+  height: 6px;
+  background: var(--coral);
+  border-radius: 50%;
+  margin-top: 5px;
+  flex-shrink: 0;
+  opacity: 0.6;
+}
+.p10-item-text {
+  font-family: var(--sans);
+  font-size: 11.5px;
+  font-weight: 400;
+  color: var(--black);
+  line-height: 1.6;
+}
+.p10-item-text em {
+  font-style: normal;
+  font-weight: 600;
+  color: var(--gray);
+}
+
+/* ================================
+   TRANG 11 — YÊU CẦU & NEXT STEP
+================================ */
+.p11 { background: var(--black); }
+.p11::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 50% 60% at 95% 10%, rgba(232,105,58,0.15) 0%, transparent 55%),
+    radial-gradient(ellipse 30% 40% at 5% 95%,  rgba(232,105,58,0.06) 0%, transparent 50%);
+}
+.p11-inner {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 44px 72px 36px;
+}
+.p11-eyebrow {
+  font-family: var(--sans);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--coral);
+  margin-bottom: 14px;
+}
+.p11-heading {
+  font-family: var(--serif);
+  font-size: 30px;
+  font-weight: 700;
+  color: rgba(255,255,255,0.92);
+  line-height: 1.2;
+  margin-bottom: 22px;
+}
+.p11-cols { display: flex; gap: 20px; flex: 1; min-height: 0; align-items: stretch; }
+.p11-col-left { flex: 1.6; display: flex; flex-direction: column; }
+.p11-col-right { flex: 1; display: flex; flex-direction: column; justify-content: flex-start; gap: 10px; }
+.p11-req-label {
+  font-family: var(--sans);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.3);
+  margin-bottom: 10px;
+}
+.p11-req-table { width: 100%; border-collapse: collapse; font-family: var(--sans); flex: 1; height: 100%; }
+.p11-req-table th {
+  font-size: 9px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: rgba(255,255,255,0.25);
+  text-align: left;
+  padding: 8px 12px;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+.p11-req-table td {
+  font-size: 12px;
+  color: rgba(255,255,255,0.7);
+  padding: 13px 12px;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  vertical-align: middle;
+  line-height: 1.5;
+}
+.p11-req-table td:first-child { color: rgba(255,255,255,0.92); font-weight: 500; }
+.p11-req-table .deadline {
+  color: var(--coral-mid);
+  font-weight: 600;
+  white-space: nowrap;
+}
+.p11-req-table tr:last-child td { border-bottom: none; }
+.p11-next-label {
+  font-family: var(--sans);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.3);
+  margin-bottom: 10px;
+}
+.p11-next-item {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 14px 16px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.07);
+  border-radius: 8px;
+}
+.p11-next-num {
+  font-family: var(--serif);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--coral);
+  opacity: 0.35;
+  line-height: 1;
+  flex-shrink: 0;
+}
+.p11-next-text {
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 400;
+  color: rgba(255,255,255,0.75);
+  line-height: 1.6;
+}
+.p11-next-text strong { color: rgba(255,255,255,0.92); font-weight: 600; }
+.p11-footer {
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+.p11-footer-brand {
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 500;
+  color: rgba(255,255,255,0.2);
+  letter-spacing: 1px;
+}
+.p11-footer-email {
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 400;
+  color: rgba(255,255,255,0.2);
+}
+
+/* ================================
+   FONT SIZE MINIMUM — 14px cho body text, 11px cho decorative labels
+================================ */
+
+/* Body / readable text → min 14px */
+.p0-meta-item, .p0-meta-item span, .p0-agency, .p0-client,
+.p1-callout-sub, .p1-card-title, .p1-card-body,
+.p2-group-intro, .p2-row-val, .p2-bar-desc, .p2-bar-pct,
+.p3-metric-label, .p3-table td, .p3-note,
+.p4-step-sub, .p4-table td,
+.p5-driver-body, .p5-driver-sub .p5-driver-body, .p5-driver-note,
+.p6-row-val,
+.p7-goal, .p7-item-title, .p7-item-body, .p7-freq-table td,
+.p8-table td, .p8-targeting-body, .p8-funnel-step,
+.p9-clv-sub, .p9-clv-cir, .p9-note,
+.p10-phase-period, .p10-item-text,
+.p11-req-table td, .p11-next-text
+{ font-size: 14px; }
+
+/* Trang 9 funnel table — 14px, padding nhỏ để vừa 9 rows */
+.p9-funnel-table td, .p9-funnel-table td:not(:first-child)
+{ font-size: 14px; }
+
+/* Decorative labels → min 11px */
+.eyebrow,
+.p1-callout-label, .p1-opp-label,
+.p2-group-tag, .p2-budget-label,
+.p3-kpi-label, .p3-table th,
+.p4-journey-label, .p4-step-num, .p4-channel-label, .p4-table th,
+.p5-driver-tag,
+.p7-item-tag, .p7-freq-label, .p7-freq-table th,
+.p8-section-label, .p8-table th,
+.p9-section-label, .p9-clv-label, .p9-funnel-table th,
+.p10-phase-num
+{ font-size: 11px; }
+
+/* ================================
+   TYPOGRAPHY OVERRIDE — Playfair chỉ cho page heading
+================================ */
+
+/* Accent/display numbers → sans 700 */
+.p1-card-num, .p3-metric-val, .p9-clv-val, .p11-next-num
+{ font-family: var(--sans); font-weight: 700; }
+
+/* Quote callout → sans 700 (bolder, cleaner) */
+.p1-callout-text
+{ font-family: var(--sans); font-weight: 700; }
+
+/* Section sub-headings → sans 600 */
+.p2-group-title, .p4-step-name,
+.p6-item-title, .p10-phase-title
+{ font-family: var(--sans); font-weight: 600; }
+
+/* Driver titles — main col và sub col */
+.p5-driver-title
+{ font-family: var(--sans); font-weight: 700; }
+
+/* ================================
+   COLOR HIERARCHY — coral chỉ cho metric, highlight row, CTA
+================================ */
+
+/* Section/sub-section labels → gray-dim (không compete với metric values) */
+.p1-opp-label,
+.p2-budget-label,
+.p3-kpi-label,
+.p4-channel-label,
+.p6-item-tag,
+.p7-freq-label,
+.p8-section-label,
+.p9-section-label
+{ color: var(--gray-dim); }
+
+/* ================================
+   PRINT
+================================ */
+@media print {
+  @page { size: A4 landscape; margin: 0; }
+  body { background: none; padding: 0; gap: 0; }
+  .page { box-shadow: none; page-break-after: always; }
+}
+</style>
+</head>
+<body>
+
+<!-- ================================
+     TRANG 0 — COVER
+================================ -->
+<div class="page p0">
+  <div class="p0-inner">
+    <div class="p0-top">
+      <div class="p0-agency">CITO Performance Marketing</div>
+      <div class="p0-tag">T7 – T12 / 2026</div>
+    </div>
+    <div class="p0-middle">
+      <div class="p0-label">Kế hoạch Marketing</div>
+      <div class="p0-headline">Phương án tăng trưởng 6 tháng</div>
+      <div class="p0-client">Khách hàng: <strong>Viện Dưỡng Lão Xuân Hoa</strong></div>
+      <div class="p0-bar"></div>
+    </div>
+    <div class="p0-bottom">
+      <div class="p0-meta">
+        <div class="p0-meta-item">Ngày lập: <span>16/06/2026</span></div>
+        <div class="p0-meta-item">Timeline: <span>Tháng 7 – Tháng 12/2026</span></div>
+        <div class="p0-meta-item">Đơn vị thực hiện: <span>CITO Performance Marketing</span></div>
+      </div>
+      <div class="p0-pg light">00 · 10</div>
+    </div>
+  </div>
+</div>
+
+<!-- ================================
+     TRANG 1 — PHÂN TÍCH THỊ TRƯỜNG
+================================ -->
+<div class="page p1">
+  <div class="page-inner">
+    <div class="eyebrow">I · Phân tích thị trường</div>
+    <div class="page-heading">Đặc thù ngành dưỡng lão tại Việt Nam</div>
+
+    <div class="p1-callout">
+      <div class="p1-callout-label">Insight chính</div>
+      <div class="p1-callout-text">Ngành có rào cản tâm lý cao nhất trong các dịch vụ gia đình</div>
+      <div class="p1-callout-sub">Quyết định gửi ba/mẹ vào viện đòi hỏi sự tin tưởng hoàn toàn — chu kỳ ra quyết định thường kéo dài nhiều tuần đến nhiều tháng. Không giống F&B hay mỹ phẩm, đây là ngành mà brand recognition quyết định toàn bộ.</div>
+    </div>
+
+    <div class="p1-opp-label">Cơ hội thị trường</div>
+    <div class="p1-cards">
+      <div class="p1-card">
+        <div class="p1-card-num">01</div>
+        <div class="p1-card-title">Nhu cầu tăng mạnh tại Hạ Long</div>
+        <div class="p1-card-body">Hạ Long & Quảng Ninh đang phát triển kinh tế nhanh — nhiều gia đình có cả 2 vợ chồng đi làm, không có thời gian chăm sóc người cao tuổi. Nhu cầu dưỡng lão chuyên nghiệp tăng theo tốc độ đô thị hoá.</div>
+      </div>
+      <div class="p1-card">
+        <div class="p1-card-num">02</div>
+        <div class="p1-card-title">Thị trường Hạ Long còn thiếu</div>
+        <div class="p1-card-body">Không giống Hà Nội hay TP.HCM, Hạ Long chưa có nhiều cơ sở dưỡng lão có đội ngũ y tế bài bản. Khoảng trống thị trường lớn — brand đầu tiên làm tốt sẽ chiếm vị thế dẫn đầu.</div>
+      </div>
+      <div class="p1-card">
+        <div class="p1-card-num">03</div>
+        <div class="p1-card-title">AOV hấp dẫn</div>
+        <div class="p1-card-body">Hợp đồng trung bình 6–8 tháng. Giá 10tr/tháng × 7 tháng (trung bình) = <strong>AOV ~60–80tr/khách</strong> — cao hơn hầu hết ngành dịch vụ B2C.</div>
+      </div>
+    </div>
+
+    <div style="margin-top: 16px; background: var(--cream-dark); border-radius: 8px; padding: 12px 18px; display: flex; align-items: center; gap: 16px;">
+      <div style="font-family: var(--sans); font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--coral); flex-shrink: 0;">Địa lý mục tiêu</div>
+      <div style="width: 1px; height: 24px; background: var(--border); flex-shrink: 0;"></div>
+      <div style="font-family: var(--sans); font-size: 13px; font-weight: 400; color: var(--gray); line-height: 1.5;">
+        <strong style="color: var(--black);">Hạ Long, Quảng Ninh</strong> là thị trường chính · Targeting lan rộng sang
+        <strong style="color: var(--black);">Uông Bí, Cẩm Phả, Móng Cái</strong> từ T9 khi đã ổn định · Tiếp cận
+        <strong style="color: var(--black);">Hải Phòng</strong> như thị trường lân cận tiềm năng
+      </div>
+    </div>
+  </div>
+  <div class="pg-num">01 · 10</div>
+</div>
+
+<!-- ================================
+     TRANG 2 — PHÂN KHÚC KHÁCH HÀNG
+================================ -->
+<div class="page p2">
+  <div class="page-inner">
+    <div class="eyebrow">II · Phân khúc khách hàng</div>
+    <div class="page-heading">2 nhóm khách hàng cần chiến lược tiếp cận khác nhau</div>
+
+    <div class="p2-groups">
+      <div class="p2-group">
+        <div class="p2-group-tag">Nhóm 1 — Chiếm đa số</div>
+        <div class="p2-group-title">Có rào cản tâm lý, chưa sẵn sàng quyết định</div>
+        <div class="p2-group-intro">Con cái chưa dám đề xuất vì sợ bị đánh giá. Họ không thiếu nhu cầu — thiếu sự cho phép về mặt tâm lý.</div>
+        <div class="p2-rows">
+          <div class="p2-row"><div class="p2-row-key">Nỗi lo</div><div class="p2-row-val">Định kiến cá nhân, người xung quanh, sợ người nhà không đồng thuận</div></div>
+          <div class="p2-row"><div class="p2-row-key">Định kiến</div><div class="p2-row-val">Gửi bố mẹ/người thân vào viện dưỡng lão = Chưa làm tròn trách nhiệm, nghĩa vụ</div></div>
+          <div class="p2-row"><div class="p2-row-key">Trigger</div><div class="p2-row-val">Con cái bận rộn, ở xa, hoặc không có điều kiện chăm sóc tốt hơn tại nhà</div></div>
+          <div class="p2-row"><div class="p2-row-key">Message</div><div class="p2-row-val">Tìm cho ông bà một môi trường lý tưởng để an dưỡng — có chuyên gia chăm sóc, có bạn bè, có cuộc sống vui vẻ ý nghĩa. Đó là cách yêu thương đủ đầy: bố mẹ già cũng cần một cuộc sống phong phú.</div></div>
+        </div>
+      </div>
+
+      <div class="p2-group hi">
+        <div class="p2-group-tag">Nhóm 2 — Gần chốt nhất</div>
+        <div class="p2-group-title">Đã sẵn sàng, đang so sánh và chọn lựa</div>
+        <div class="p2-group-intro">Đã chấp nhận việc gửi ba/mẹ vào viện. Cần lý do để chọn Xuân Hoa thay vì nơi khác.</div>
+        <div class="p2-rows">
+          <div class="p2-row"><div class="p2-row-key">Quan tâm</div><div class="p2-row-val">Uy tín · Cơ sở vật chất · Đội ngũ · Có thể tham quan không</div></div>
+          <div class="p2-row"><div class="p2-row-key">Hành vi</div><div class="p2-row-val">Tìm Google, hỏi người quen, xem review, inbox hỏi giá</div></div>
+          <div class="p2-row"><div class="p2-row-key">Trigger</div><div class="p2-row-val">Đã tham khảo 1–2 nơi, đang cân nhắc lần cuối</div></div>
+          <div class="p2-row"><div class="p2-row-key">Message</div><div class="p2-row-val">Bằng chứng thực tế (tour, video) · Cam kết chất lượng · Ưu đãi đăng ký sớm</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="p2-budget">
+      <div class="p2-budget-label">Phân bổ ngân sách theo nhóm</div>
+      <div class="p2-budget-bars">
+        <div class="p2-bar-item">
+          <div class="p2-bar-pct">70%</div>
+          <div class="p2-bar-track"><div class="p2-bar-fill" style="width:70%"></div></div>
+          <div class="p2-bar-desc">Con cái 30–50 tuổi, đã lập gia đình, bận rộn</div>
+        </div>
+        <div class="p2-bar-item">
+          <div class="p2-bar-pct" style="color:var(--gray)">20%</div>
+          <div class="p2-bar-track"><div class="p2-bar-fill" style="width:20%; background:var(--gray-dim)"></div></div>
+          <div class="p2-bar-desc">Vợ/chồng 50–65 tuổi, đang cân nhắc</div>
+        </div>
+        <div class="p2-bar-item">
+          <div class="p2-bar-pct" style="color:var(--border)">10%</div>
+          <div class="p2-bar-track"><div class="p2-bar-fill" style="width:10%; background:var(--border)"></div></div>
+          <div class="p2-bar-desc">Người cao tuổi 60+ tự tìm hiểu</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="pg-num">02 · 10</div>
+</div>
+
+<!-- ================================
+     TRANG 3 — MỤC TIÊU & KPI
+================================ -->
+<div class="page p3">
+  <div class="page-inner">
+    <div class="eyebrow">III · Mục tiêu & KPI</div>
+    <div class="page-heading">Mục tiêu 6 tháng & chỉ số đo lường</div>
+
+    <div class="p3-metrics">
+      <div class="p3-metric">
+        <div class="p3-metric-val">50</div>
+        <div class="p3-metric-label">khách ký hợp đồng<br>từ T7 – T12/2026</div>
+      </div>
+      <div class="p3-metric">
+        <div class="p3-metric-val">~70tr</div>
+        <div class="p3-metric-label">AOV trung bình<br>10tr/tháng × 6–8 tháng</div>
+      </div>
+      <div class="p3-metric">
+        <div class="p3-metric-val">~500tr</div>
+        <div class="p3-metric-label">doanh thu/tháng<br>khi đạt 50 khách</div>
+      </div>
+    </div>
+
+    <div class="p3-kpi-label">Lộ trình theo giai đoạn</div>
+    <table class="p3-table">
+      <thead>
+        <tr>
+          <th>Giai đoạn</th>
+          <th>Trọng tâm</th>
+          <th style="text-align:center">Khách mới/tháng</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>T7 — Setup + Khai trương</td><td>Xây nền, chạy awareness, test creative</td><td style="text-align:center">3–7</td></tr>
+        <tr><td>T8–T9 — Build Trust</td><td>Scale tệp tốt, thu thập testimonial đầu tiên</td><td style="text-align:center">5–10</td></tr>
+        <tr><td>T10–T12 — Scale + Convert</td><td>Đẩy social proof, tối ưu conversion</td><td style="text-align:center; font-weight:600; color:var(--coral)">8–14</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="pg-num">03 · 10</div>
+</div>
+
+<!-- ================================
+     TRANG 4 — CHIẾN LƯỢC TỔNG THỂ
+================================ -->
+<div class="page p4">
+  <div class="page-inner">
+    <div class="eyebrow">IV · Chiến lược tổng thể</div>
+    <div class="page-heading">Customer Journey & vai trò từng kênh</div>
+
+    <div class="p4-journey-label">Hành trình khách hàng</div>
+    <div class="p4-journey">
+      <div class="p4-step active">
+        <div class="p4-step-num">01</div>
+        <div class="p4-step-name">Awareness</div>
+        <div class="p4-step-sub">TikTok / FB Ads<br>Xây dựng nhận diện</div>
+      </div>
+      <div class="p4-arrow">›</div>
+      <div class="p4-step">
+        <div class="p4-step-num">02</div>
+        <div class="p4-step-name">Interest</div>
+        <div class="p4-step-sub">Xem video<br>chuyên gia</div>
+      </div>
+      <div class="p4-arrow">›</div>
+      <div class="p4-step">
+        <div class="p4-step-num">03</div>
+        <div class="p4-step-name">Consideration</div>
+        <div class="p4-step-sub">Nhắn Messenger<br>Tư vấn 1-1</div>
+      </div>
+      <div class="p4-arrow">›</div>
+      <div class="p4-step">
+        <div class="p4-step-num">04</div>
+        <div class="p4-step-name">Decision</div>
+        <div class="p4-step-sub">Tour tham quan<br>Ký HĐ</div>
+      </div>
+    </div>
+
+    <div class="p4-channel-label">Vai trò từng kênh</div>
+    <table class="p4-table">
+      <thead>
+        <tr><th>Kênh</th><th>Vai trò</th><th>Nội dung chính</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Facebook Ads <span class="badge">Chính</span></td>
+          <td>Lead generation</td>
+          <td>Video xây dựng nhận diện thương hiệu, tác động định kiến, chuyên gia chia sẻ → Form/Messenger</td>
+        </tr>
+        <tr>
+          <td>TikTok</td>
+          <td>Awareness — phủ rộng</td>
+          <td>Video ngắn hậu trường, quy trình chăm sóc, góc nhìn founder</td>
+        </tr>
+        <tr>
+          <td>Messenger</td>
+          <td>Nurture & chốt</td>
+          <td>Tư vấn 1-1, gửi thông tin gói, nhắc lịch tham quan</td>
+        </tr>
+        <tr>
+          <td>Fanpage</td>
+          <td>Hub content</td>
+          <td>Đăng bài đều đặn, build community gia đình quan tâm dưỡng lão</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="pg-num">04 · 10</div>
+</div>
+
+<!-- ================================
+     TRANG 5 — PURCHASE DRIVER
+================================ -->
+<div class="page p5">
+  <div class="page-inner">
+    <div class="eyebrow">V · Purchase Driver</div>
+    <div class="page-heading">Yếu tố thúc đẩy quyết định mua</div>
+
+    <div class="p5-drivers" style="display:flex; gap:14px; flex:1;">
+      <!-- Main driver -->
+      <div class="p5-driver-main">
+        <div class="p5-driver-tag">Yếu tố chính · Brand Recognition</div>
+        <div class="p5-driver-title">Độ nhận biết thương hiệu</div>
+        <div class="p5-driver-body">
+          Khách cần nhìn thấy Xuân Hoa nhiều lần trước khi tin tưởng. Ngân sách phải duy trì đều đặn — không dồn 1 đợt rồi nghỉ.<br><br>
+          Ngành dưỡng lão đặc biệt nhạy cảm: khách không mua vì quảng cáo một lần — họ mua khi thương hiệu đã quen mặt, đã được nhiều người xác nhận, và đã thấy đủ bằng chứng về chất lượng thực tế.
+        </div>
+        <div class="p5-driver-note">
+          T7–T9: Content founder story + đội ngũ + quy trình là công cụ xây brand recognition. Từ T10, brand identity tự đứng được.
+        </div>
+      </div>
+
+      <!-- Sub drivers -->
+      <div class="p5-subs">
+        <div class="p5-driver-sub" style="flex:1;">
+          <div class="p5-driver-tag">Yếu tố phụ 1 · Social Proof</div>
+          <div class="p5-driver-title">Bằng chứng từ khách thực tế</div>
+          <div class="p5-driver-body">Số khách đang ở, chia sẻ của gia đình, review thực tế. Đặc biệt quan trọng với Nhóm 2 (đang so sánh). Mỗi testimonial thực tế có giá trị hơn 10 bài quảng cáo.</div>
+        </div>
+        <div class="p5-driver-sub" style="flex:1;">
+          <div class="p5-driver-tag">Yếu tố phụ 2 · Facility Transparency</div>
+          <div class="p5-driver-title">Trải nghiệm trước khi đến</div>
+          <div class="p5-driver-body">Tour thực tế, video hậu trường giúp khách "trải nghiệm" trước khi đến tham quan — giảm ma sát tâm lý, tăng tỷ lệ đặt lịch và tỷ lệ chốt sau tour.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="pg-num">05 · 10</div>
+</div>
+
+<!-- ================================
+     TRANG 6 — CONTENT NHÓM A
+================================ -->
+<div class="page p6" style="background: var(--white);">
+  <div class="page-inner">
+    <div class="eyebrow">VI · Kế hoạch content</div>
+    <div class="page-heading">Nhóm A — Content chuyển đổi</div>
+
+    <div class="p7-goal" style="border-left-color: var(--coral); background: var(--cream);">
+      <strong>Mục tiêu:</strong> Tạo lead — đặt lịch tham quan / inbox hỏi thông tin &nbsp;·&nbsp; <strong>Phân phối:</strong> Facebook Ads + TikTok Ads &nbsp;·&nbsp; <strong>Sản xuất:</strong> 2 đợt — Đợt 1 (T7): 5 video chính + 5 biến thể · Đợt 2 (T9): 5 video chính + 5 biến thể (tích hợp testimonial, scale winner T7–T8). Tổng 20 assets dùng xuyên suốt T7–T12
+    </div>
+
+    <div class="p7-cols">
+      <div class="p7-col">
+        <div class="p7-item">
+          <div class="p7-item-tag">A1</div>
+          <div class="p7-item-title">Con an tâm — cha mẹ vui khoẻ</div>
+          <div class="p7-item-body">Nhắm Nhóm 1 — nhịp sống bận rộn, không thể lúc nào cũng ở bên cha mẹ. Ở Xuân Hoa, cha mẹ có bạn bè cùng trang lứa, có sinh hoạt mỗi ngày — vui khoẻ và có ích. Con an tâm, cha mẹ sống trọn vẹn hơn. Video 20–30s · Dual benefit · CTA: đặt lịch tham quan miễn phí</div>
+        </div>
+        <div class="p7-item">
+          <div class="p7-item-tag">A2</div>
+          <div class="p7-item-title">Tour cơ sở vật chất nhanh</div>
+          <div class="p7-item-body">"Xem trước khi đến — tour Xuân Hoa trong 60 giây." Nhắm Nhóm 2 đang so sánh. Walk-through phòng ở, sinh hoạt, bếp ăn, khu y tế, sân vườn — gimbal, ánh sáng tự nhiên. Video 30–60s · Text overlay highlight tiêu chuẩn · CTA đặt lịch</div>
+        </div>
+      </div>
+
+      <div class="p7-col">
+        <div class="p7-item">
+          <div class="p7-item-tag">A3</div>
+          <div class="p7-item-title">Giải pháp trọn vẹn hơn thuê người chăm</div>
+          <div class="p7-item-body">Nhắm người chưa nghĩ đến viện DL — đang cân nhắc thuê giúp việc. Tìm người đúng ý, phù hợp nề nếp, biết chăm người cao tuổi không dễ. Viện DL là giải pháp trọn vẹn: cha mẹ được phụng dưỡng bài bản, khỏe cả thể chất lẫn tinh thần. Carousel 3–5 slide · Tone tư vấn, không phán xét · CTA: tư vấn miễn phí</div>
+        </div>
+        <div class="p7-item">
+          <div class="p7-item-tag">A4</div>
+          <div class="p7-item-title">Offer / Ưu đãi — Remarketing</div>
+          <div class="p7-item-body">"Tham quan miễn phí — gặp trực tiếp đội ngũ và xem cơ sở." Nhắm người đã xem video nhưng chưa để lại thông tin. Thiết kế clean, offer nổi bật. Static banner hoặc video 10–15s · Strong CTA · Retargeting</div>
+        </div>
+
+        <div class="p7-freq">
+          <div class="p7-freq-label">Phân phối & tần suất</div>
+          <table class="p7-freq-table">
+            <thead>
+              <tr><th>Kênh</th><th>Loại</th><th>Số lượng/tháng</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Facebook Ads</td><td>Đợt 1 (T7): 10 assets</td><td>5 chính + 5 biến thể</td></tr>
+              <tr><td>Facebook Ads</td><td>Đợt 2 (T9): 10 assets mới</td><td>Tích hợp testimonial · Scale winner</td></tr>
+              <tr><td>TikTok Ads</td><td>Pool 20 assets</td><td>Ưu tiên cut ngắn · Rotate theo hiệu quả</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="pg-num">06 · 10</div>
+</div>
+
+<!-- ================================
+     TRANG 7 — CONTENT NHÓM B
+================================ -->
+<div class="page p7">
+  <div class="page-inner">
+    <div class="eyebrow">VII · Kế hoạch content</div>
+    <div class="page-heading">Nhóm B — Content truyền thông</div>
+
+    <div class="p7-goal">
+      <strong>Mục tiêu:</strong> Tăng nhận diện, tạo quen thuộc → tin tưởng theo thời gian &nbsp;·&nbsp; <strong>Phân phối:</strong> Fanpage organic + TikTok organic
+    </div>
+
+    <div class="p7-cols">
+      <div class="p7-col">
+        <div class="p7-item">
+          <div class="p7-item-tag">B1</div>
+          <div class="p7-item-title">Góc nhìn thực tế</div>
+          <div class="p7-item-body">Kể chuyện tự nhiên: trước và sau khi gửi ông bà vào viện · Những điều người chăm sóc học được từ các cụ · Một ngày làm việc của điều dưỡng. Video 45–90s · Documentary style · Đăng thành series</div>
+        </div>
+        <div class="p7-item">
+          <div class="p7-item-tag">B2</div>
+          <div class="p7-item-title">Hậu trường & Quy trình</div>
+          <div class="p7-item-body">"1 ngày tại Xuân Hoa — ba/mẹ bạn được chăm sóc như thế này". Sáng: ăn sáng, tập thể dục · Chiều: nghỉ ngơi, sinh hoạt. Series 30–60s hoặc video dài 3–5 phút</div>
+        </div>
+        <div class="p7-item">
+          <div class="p7-item-tag">B3</div>
+          <div class="p7-item-title">Chuyên gia & Đội ngũ</div>
+          <div class="p7-item-body">"Người chăm sóc ba/mẹ bạn là ai?" · Interview style · Điều dưỡng/y sĩ nói tự nhiên. Video Q&A 45–90s · Mỗi video 1 câu hỏi thực tế</div>
+        </div>
+      </div>
+
+      <div class="p7-col">
+        <div class="p7-item">
+          <div class="p7-item-tag">B4</div>
+          <div class="p7-item-title">Cuộc sống hàng ngày</div>
+          <div class="p7-item-body">Người cao tuổi sống vui, khỏe, có bạn bè · Chơi cờ, xem TV, tập thể dục sáng, sinh nhật · Không dàn dựng. Short clip 15–30s · 3–4 lần/tuần · Không cần CTA</div>
+        </div>
+        <div class="p7-item">
+          <div class="p7-item-tag">B5</div>
+          <div class="p7-item-title">Testimonial gia đình</div>
+          <div class="p7-item-body">"Tôi từng do dự 6 tháng trước khi đưa ba vào đây" · Quay tự nhiên · Cảm xúc thật · Video 60–120s. Có thể dùng lại cho ads khi đủ social proof</div>
+        </div>
+
+        <div class="p7-freq">
+          <div class="p7-freq-label">Tần suất đăng</div>
+          <table class="p7-freq-table">
+            <thead>
+              <tr><th>Kênh</th><th>Nhóm A (Ads)</th><th>Nhóm B (Organic)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Facebook Ads</td><td>Pool 20 assets · 2 đợt (T7 + T9) · Rotate theo hiệu quả</td><td>—</td></tr>
+              <tr><td>Fanpage</td><td>—</td><td>5–6 bài/tuần</td></tr>
+              <tr><td>TikTok Ads</td><td>Từ pool 20 assets · Cut ngắn cho TikTok</td><td>—</td></tr>
+              <tr><td>TikTok Organic</td><td>—</td><td>3–4 video/tuần</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="pg-num">07 · 10</div>
+</div>
+
+<!-- ================================
+     TRANG 8 — KẾ HOẠCH QUẢNG CÁO
+================================ -->
+<div class="page p8">
+  <div class="page-inner">
+    <div class="eyebrow">VIII · Kế hoạch quảng cáo</div>
+    <div class="page-heading">Phân bổ ngân sách & chiến thuật chạy ads</div>
+
+    <div class="p8-cols">
+      <div class="p8-col-left">
+        <div>
+          <div class="p8-section-label">Phân bổ ngân sách hàng tháng</div>
+          <table class="p8-table">
+            <thead>
+              <tr><th>Hạng mục</th><th>Số tiền</th><th>Mô tả</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Facebook — Awareness</td><td>15%</td><td>Video Views / Reach · Tệp lạnh · Build nhận diện</td></tr>
+              <tr><td>Facebook — Conversion</td><td>80%</td><td>Lead Gen / Messenger · Retarget tệp đã xem video</td></tr>
+              <tr><td>TikTok Ads</td><td>5%</td><td>Reach + Video Views</td></tr>
+              <tr><td>Phí CITO quản lý ads</td><td>6 triệu</td><td>Ngân sách ≤40tr đa kênh</td></tr>
+              <tr><td>Content direction</td><td>2–3 triệu</td><td>CITO lên script 2 đợt (T7 + T9) · Khách tự execute</td></tr>
+              <tr class="total-row"><td>Tổng chi phí/tháng</td><td>39–49 triệu</td><td>Trong budget 40–50tr</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="p8-setup">
+          <div class="p8-section-label">Setup one-time (Tháng 7)</div>
+          <table class="p8-table">
+            <tbody>
+              <tr><td>Landing page đặt lịch tham quan</td><td style="text-align:right; font-weight:600; color:var(--coral)">4 triệu</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="p8-col-right">
+        <div class="p8-targeting">
+          <div class="p8-section-label">Targeting Facebook Ads</div>
+          <div class="p8-targeting-body">
+            <strong>Tệp chính:</strong> Con cái 30–50 tuổi · TP.HCM / Hà Nội · Quan tâm: chăm sóc gia đình, sức khỏe người cao tuổi, bảo hiểm, dịch vụ y tế<br><br>
+            <strong>Tệp lookalike:</strong> Người xem 50%+ video · Người đã vào landing page chưa điền form
+          </div>
+        </div>
+
+        <div class="p8-funnel">
+          <div class="p8-section-label" style="color:rgba(255,255,255,0.3)">Funnel quảng cáo</div>
+          <div class="p8-funnel-step"><strong>Bước 1</strong> &nbsp;Video view campaign (awareness) — tệp lạnh</div>
+          <div class="p8-funnel-arrow">↓</div>
+          <div class="p8-funnel-step"><strong>Bước 2</strong> &nbsp;Retarget → Lead form / Click to Messenger</div>
+          <div class="p8-funnel-arrow">↓</div>
+          <div class="p8-funnel-step"><strong>Bước 3</strong> &nbsp;Tư vấn Messenger → Đặt lịch tham quan</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="pg-num">08 · 10</div>
+</div>
+
+<!-- ================================
+     TRANG 9 — DỰ BÁO DOANH THU
+================================ -->
+<div class="page p9">
+  <div class="page-inner">
+    <div class="eyebrow">IX · Dự báo doanh thu</div>
+    <div class="page-heading">Phễu chuyển đổi & hiệu quả đầu tư</div>
+
+    <table class="p9-funnel-table">
+      <thead>
+        <tr>
+          <th style="text-align:left;">Chỉ số</th>
+          <th>T7</th><th>T8</th><th>T9</th><th>T10</th><th>T11</th><th>T12</th><th>Tổng</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Doanh thu mới</td><td>60tr</td><td>70tr</td><td>90tr</td><td>100tr</td><td>110tr</td><td>120tr</td><td>~550tr</td></tr>
+        <tr class="revenue-row"><td>Doanh thu tích lũy</td><td>60tr</td><td>130tr</td><td>220tr</td><td>320tr</td><td>430tr</td><td>550tr</td><td>—</td></tr>
+        <tr class="spend-row group-sep"><td>Chi phí quảng cáo</td><td>30tr</td><td>33tr</td><td>35tr</td><td>38tr</td><td>38tr</td><td>40tr</td><td>~214tr</td></tr>
+        <tr><td>Raw leads</td><td>170</td><td>205</td><td>250</td><td>290</td><td>315</td><td>330</td><td>~1.560</td></tr>
+        <tr><td>Qualified leads</td><td>30</td><td>36</td><td>44</td><td>51</td><td>55</td><td>58</td><td>~274</td></tr>
+        <tr><td>CPL</td><td>175k</td><td>160k</td><td>140k</td><td>130k</td><td>120k</td><td>120k</td><td>—</td></tr>
+        <tr><td>Số khách tham quan</td><td>8</td><td>10</td><td>12</td><td>14</td><td>15</td><td>16</td><td>~75</td></tr>
+        <tr class="highlight-row"><td>Số khách ký mới</td><td>6</td><td>7</td><td>9</td><td>10</td><td>11</td><td>12</td><td>~55</td></tr>
+        <tr class="group-sep"><td>CIR</td><td style="color:#E8693A; font-weight:600; text-align:center;">~50%</td><td>~25%</td><td>~16%</td><td>~12%</td><td>~9%</td><td>~7%</td><td>—</td></tr>
+      </tbody>
+    </table>
+    <p class="p9-note">CIR T7 cao (~50%) là bình thường — chi phí đầu tư xây brand. Ổn định dưới 10% từ T11 trở đi.</p>
+  </div>
+  <div class="pg-num">09 · 10</div>
+</div>
+
+<!-- ================================
+     TRANG 10 — TIMELINE
+================================ -->
+<div class="page p10">
+  <div class="page-inner" style="justify-content: flex-start;">
+    <div class="eyebrow">X · Timeline triển khai</div>
+    <div class="page-heading">Lộ trình 3 giai đoạn</div>
+
+    <div class="p10-phases">
+      <div class="p10-phase">
+        <div class="p10-phase-header">
+          <div class="p10-phase-num">Giai đoạn 1</div>
+          <div class="p10-phase-title">Setup + Khai trương</div>
+          <div class="p10-phase-period">Tháng 7</div>
+        </div>
+        <div class="p10-phase-body">
+          <div class="p10-items">
+            <div class="p10-item"><div class="p10-dot"></div><div class="p10-item-text"><em>Tuần 1:</em> Sản xuất Đợt 1 — 10 video assets (5 chính + 5 biến thể) theo kịch bản CITO</div></div>
+            <div class="p10-item"><div class="p10-dot"></div><div class="p10-item-text"><em>Tuần 1–2:</em> Setup landing page, cài pixel/tracking, kết nối Messenger</div></div>
+            <div class="p10-item"><div class="p10-dot"></div><div class="p10-item-text"><em>Tuần 2:</em> Bắt đầu chạy awareness ads — video hậu trường + founder story</div></div>
+            <div class="p10-item"><div class="p10-dot"></div><div class="p10-item-text"><em>Tuần 3:</em> Khai trương — Livestream Facebook + bài khai trương Fanpage</div></div>
+            <div class="p10-item"><div class="p10-dot"></div><div class="p10-item-text"><em>Tuần 4:</em> Bắt đầu lead gen ads, test A/B creative đầu tiên</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="p10-phase">
+        <div class="p10-phase-header">
+          <div class="p10-phase-num">Giai đoạn 2</div>
+          <div class="p10-phase-title">Build Trust</div>
+          <div class="p10-phase-period">Tháng 8 – 9</div>
+        </div>
+        <div class="p10-phase-body">
+          <div class="p10-items">
+            <div class="p10-item"><div class="p10-dot"></div><div class="p10-item-text">Đẩy content chuyên gia + quy trình chăm sóc thực tế</div></div>
+            <div class="p10-item"><div class="p10-dot"></div><div class="p10-item-text">Scale ngân sách tệp tốt từ T7</div></div>
+            <div class="p10-item"><div class="p10-dot"></div><div class="p10-item-text">Thu thập testimonial đầu tiên từ gia đình khách đang ở</div></div>
+            <div class="p10-item"><div class="p10-dot"></div><div class="p10-item-text">Tối ưu CPL, loại creative kém hiệu quả</div></div>
+            <div class="p10-item"><div class="p10-dot"></div><div class="p10-item-text"><em>Tuần 1 T9:</em> Sản xuất Đợt 2 — 10 video assets mới (tích hợp testimonial, scale winner T7–T8)</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="p10-phase">
+        <div class="p10-phase-header">
+          <div class="p10-phase-num">Giai đoạn 3</div>
+          <div class="p10-phase-title">Scale + Convert</div>
+          <div class="p10-phase-period">Tháng 10 – 12</div>
+        </div>
+        <div class="p10-phase-body">
+          <div class="p10-items">
+            <div class="p10-item"><div class="p10-dot"></div><div class="p10-item-text">Đẩy mạnh testimonial + social proof đã tích lũy từ T8–T9</div></div>
+            <div class="p10-item"><div class="p10-dot"></div><div class="p10-item-text">Facebook Live tour cơ sở định kỳ 2 tuần/lần</div></div>
+            <div class="p10-item"><div class="p10-dot"></div><div class="p10-item-text">Ưu đãi gói cuối năm / đăng ký đầu năm 2027</div></div>
+            <div class="p10-item"><div class="p10-dot"></div><div class="p10-item-text">Báo cáo tổng kết 6 tháng, đề xuất kế hoạch 2027</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="pg-num">10 · 10</div>
+</div>
+
+
+</body>
+</html>
